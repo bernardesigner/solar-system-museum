@@ -1,0 +1,352 @@
+{
+  "meta": {
+    "escala": "Os tamanhos e as distâncias desta exposição foram comprimidos para caber em uma jornada navegável. As proporções relativas foram preservadas o suficiente para dar noção educativa: Júpiter continua gigante, Mercúrio continua minúsculo — mas, em escala real, se o Sol fosse uma bola de futebol, Plutão seria um grão de areia a quase 1 km de distância.",
+    "atribuicao": "Texturas planetárias: Solar System Scope — licença CC BY 4.0 (solarsystemscope.com/textures)."
+  },
+  "stops": [
+    {
+      "id": "intro",
+      "kind": "intro",
+      "chapter": "Capítulo 1 · Entrada do museu",
+      "name": "Museu do Sistema Solar",
+      "subtitle": "Uma jornada guiada do Sol a Plutão",
+      "paragraphs": [
+        "Há cerca de 4,6 bilhões de anos, uma nuvem de gás e poeira colapsou sob a própria gravidade. No centro, nasceu uma estrela: o Sol. Ao redor, os restos dessa nuvem se aglutinaram em planetas, luas, asteroides e cometas — tudo o que você verá nesta exposição.",
+        "A gravidade é a curadora deste museu: é ela que mantém os planetas em órbita, arredonda os mundos e organiza cada corpo em seu lugar. Quanto mais massa, maior a atração — e o Sol, com 99,86% de toda a massa do sistema, comanda a dança.",
+        "Role a página para avançar pela exposição. Clique nos corpos celestes para saber mais, ou use o modo livre para explorar por conta própria."
+      ],
+      "scaleNote": "Nota de escala: tamanhos e distâncias foram adaptados para a visita. No espaço real, o vazio domina — a luz do Sol leva 8 minutos até a Terra e mais de 5 horas até Plutão."
+    },
+    {
+      "id": "sun",
+      "kind": "star",
+      "chapter": "Capítulo 2 · O motor do sistema",
+      "name": "Sol",
+      "type": "Estrela anã amarela (G2V)",
+      "facts": [
+        { "label": "Diâmetro", "value": "1.392.700 km — 109 Terras lado a lado" },
+        { "label": "Temperatura da superfície", "value": "≈ 5.500 °C (núcleo: 15 milhões °C)" },
+        { "label": "Idade", "value": "≈ 4,6 bilhões de anos (meio da vida)" },
+        { "label": "Rotação", "value": "≈ 25 dias no equador, 35 nos polos" },
+        { "label": "Massa do sistema", "value": "concentra 99,86% de todo o Sistema Solar" },
+        { "label": "Ciclo solar", "value": "atividade magnética em ciclos de ~11 anos" }
+      ],
+      "composition": "Hidrogênio (≈ 73%) e hélio (≈ 25%), com traços de oxigênio, carbono e ferro. No núcleo, a fusão nuclear converte 600 milhões de toneladas de hidrogênio em hélio por segundo.",
+      "atmosphere": "Camadas externas: fotosfera (a 'superfície' visível), cromosfera e coroa — que, misteriosamente, é milhões de graus mais quente que a superfície.",
+      "habitability": "O Sol não é habitável, mas é a razão de haver vida na Terra: fornece a energia da fotossíntese, aquece o planeta à temperatura da água líquida e seu campo magnético desvia parte da radiação cósmica.",
+      "curiosities": [
+        "O vento solar é um fluxo contínuo de partículas carregadas que 'sopra' do Sol — é ele que causa as auroras na Terra e molda as caudas dos cometas.",
+        "Nos picos do ciclo de 11 anos, manchas e explosões solares aumentam e podem afetar satélites e redes elétricas na Terra.",
+        "Dentro do Sol caberiam cerca de 1,3 milhão de Terras."
+      ],
+      "missions": ["Parker Solar Probe (NASA) — 'tocou' a coroa solar", "Solar Orbiter (ESA)", "SOHO — vigia solar desde 1995"]
+    },
+    {
+      "id": "mercury",
+      "kind": "planet",
+      "chapter": "Capítulo 3 · Mundos rochosos",
+      "name": "Mercúrio",
+      "type": "Planeta rochoso",
+      "facts": [
+        { "label": "Distância média do Sol", "value": "57,9 milhões km (0,39 UA)" },
+        { "label": "Diâmetro", "value": "4.879 km — o menor planeta" },
+        { "label": "Duração do dia", "value": "59 dias terrestres (rotação)" },
+        { "label": "Duração do ano", "value": "88 dias terrestres" },
+        { "label": "Temperatura", "value": "−180 °C à noite a +430 °C de dia" },
+        { "label": "Gravidade", "value": "0,38 × a da Terra" },
+        { "label": "Luas conhecidas", "value": "0" }
+      ],
+      "composition": "Rocha e metal — tem um núcleo de ferro gigante, que ocupa cerca de 85% do raio do planeta.",
+      "atmosphere": "Praticamente nenhuma: apenas uma exosfera tênue de átomos arrancados da superfície pelo vento solar. Sem atmosfera para reter calor, o contraste térmico é o mais extremo do sistema.",
+      "habitability": "Inóspito: variação térmica brutal, sem atmosfera, sem água líquida. Curiosamente, há gelo de água em crateras polares que nunca recebem luz solar.",
+      "curiosities": [
+        "Um 'dia solar' em Mercúrio (do nascer ao próximo nascer do Sol) dura 176 dias terrestres — dois anos mercurianos.",
+        "Sua superfície craterada lembra a Lua, marcada por bilhões de anos de impactos.",
+        "Está encolhendo: o resfriamento do núcleo criou 'rugas' de centenas de quilômetros."
+      ],
+      "missions": ["Mariner 10 — primeiro sobrevoo (1974)", "MESSENGER — orbitou de 2011 a 2015", "BepiColombo (ESA/JAXA) — em rota"]
+    },
+    {
+      "id": "venus",
+      "kind": "planet",
+      "chapter": "Capítulo 3 · Mundos rochosos",
+      "name": "Vênus",
+      "type": "Planeta rochoso",
+      "facts": [
+        { "label": "Distância média do Sol", "value": "108,2 milhões km (0,72 UA)" },
+        { "label": "Diâmetro", "value": "12.104 km — quase gêmeo da Terra" },
+        { "label": "Duração do dia", "value": "243 dias terrestres (e gira ao contrário)" },
+        { "label": "Duração do ano", "value": "225 dias terrestres" },
+        { "label": "Temperatura", "value": "≈ 465 °C — o planeta mais quente" },
+        { "label": "Gravidade", "value": "0,91 × a da Terra" },
+        { "label": "Luas conhecidas", "value": "0" }
+      ],
+      "composition": "Rochoso, com estrutura interna parecida com a da Terra: núcleo metálico, manto e crosta vulcânica.",
+      "atmosphere": "Densíssima: 96% CO₂, com nuvens de ácido sulfúrico. A pressão na superfície é 92 vezes a terrestre — como estar 900 m debaixo d'água. O efeito estufa descontrolado o torna mais quente que Mercúrio, mesmo estando mais longe do Sol.",
+      "habitability": "A superfície é um forno de pressão; sondas soviéticas Venera derreteram em horas. Mas a ~50 km de altitude, temperatura e pressão são quase terrestres — há hipóteses (controversas) de micro-organismos nas nuvens.",
+      "curiosities": [
+        "O dia venusiano é mais longo que o ano venusiano.",
+        "Vênus gira no sentido contrário ao dos demais planetas: lá, o Sol nasce no oeste.",
+        "É o objeto mais brilhante do céu noturno depois da Lua — a 'estrela d'alva'."
+      ],
+      "missions": ["Venera (URSS) — primeiras imagens da superfície", "Magellan — mapeou por radar", "Akatsuki (JAXA)", "Futuras: DAVINCI e VERITAS (NASA), EnVision (ESA)"]
+    },
+    {
+      "id": "earth",
+      "kind": "planet",
+      "chapter": "Capítulo 3 · Mundos rochosos",
+      "name": "Terra",
+      "type": "Planeta rochoso",
+      "facts": [
+        { "label": "Distância média do Sol", "value": "149,6 milhões km (1 UA, por definição)" },
+        { "label": "Diâmetro", "value": "12.742 km" },
+        { "label": "Duração do dia", "value": "24 horas" },
+        { "label": "Duração do ano", "value": "365,25 dias" },
+        { "label": "Temperatura média", "value": "≈ 15 °C" },
+        { "label": "Gravidade", "value": "1 g (9,8 m/s²) — a referência" },
+        { "label": "Luas conhecidas", "value": "1 — a Lua" }
+      ],
+      "composition": "Núcleo de ferro e níquel, manto rochoso e crosta fina. 71% da superfície coberta por oceanos de água líquida — o único lugar conhecido onde isso acontece de forma estável.",
+      "atmosphere": "78% nitrogênio, 21% oxigênio — este último produzido pela vida, ao longo de bilhões de anos de fotossíntese. A camada de ozônio filtra a radiação ultravioleta.",
+      "habitability": "O único mundo habitado que conhecemos. Está na 'zona habitável' do Sol: nem tão perto que a água evapore, nem tão longe que congele. Campo magnético, atmosfera e oceanos formam um sistema de suporte à vida sem igual.",
+      "astrobio": true,
+      "curiosities": [
+        "As placas tectônicas reciclam a crosta continuamente — por isso há poucas crateras visíveis.",
+        "O campo magnético, gerado pelo núcleo líquido em rotação, funciona como escudo contra o vento solar.",
+        "Vista do espaço, a Terra é um 'pálido ponto azul' — a foto feita pela Voyager 1 a 6 bilhões de km inspirou gerações."
+      ],
+      "missions": ["Milhares de satélites de observação", "ISS — laboratório orbital habitado desde 2000", "Programa Artemis — de volta à Lua como trampolim"]
+    },
+    {
+      "id": "moon",
+      "kind": "moon",
+      "chapter": "Capítulo 3 · Mundos rochosos",
+      "name": "Lua",
+      "type": "Satélite natural da Terra",
+      "facts": [
+        { "label": "Distância da Terra", "value": "384.400 km — 30 Terras enfileiradas" },
+        { "label": "Diâmetro", "value": "3.474 km" },
+        { "label": "Rotação/translação", "value": "27,3 dias (sincronizadas — mostra sempre a mesma face)" },
+        { "label": "Temperatura", "value": "−173 °C a +127 °C" },
+        { "label": "Gravidade", "value": "0,17 × a da Terra" }
+      ],
+      "composition": "Rocha silicática, com núcleo pequeno. Formou-se, segundo a teoria mais aceita, dos destroços de uma colisão entre a Terra jovem e um corpo do tamanho de Marte, há 4,5 bilhões de anos.",
+      "atmosphere": "Nenhuma significativa — por isso as pegadas dos astronautas devem durar milhões de anos.",
+      "habitability": "Sem ar e sem água líquida, mas há gelo em crateras polares permanentemente sombreadas — recurso-chave para futuras bases habitadas.",
+      "curiosities": [
+        "É a responsável pela maior parte das marés dos oceanos terrestres.",
+        "Está se afastando da Terra ~3,8 cm por ano.",
+        "12 seres humanos caminharam sobre ela entre 1969 e 1972 — o único outro mundo já pisado por nós."
+      ],
+      "missions": ["Apollo 11–17 — pousos tripulados", "Chang'e (China) — amostras do lado afastado", "Artemis (NASA) — retorno tripulado em preparação"]
+    },
+    {
+      "id": "mars",
+      "kind": "planet",
+      "chapter": "Capítulo 3 · Mundos rochosos",
+      "name": "Marte",
+      "type": "Planeta rochoso",
+      "facts": [
+        { "label": "Distância média do Sol", "value": "227,9 milhões km (1,52 UA)" },
+        { "label": "Diâmetro", "value": "6.779 km — metade da Terra" },
+        { "label": "Duração do dia", "value": "24 h 37 min — quase igual ao nosso" },
+        { "label": "Duração do ano", "value": "687 dias terrestres" },
+        { "label": "Temperatura média", "value": "≈ −63 °C" },
+        { "label": "Gravidade", "value": "0,38 × a da Terra" },
+        { "label": "Luas conhecidas", "value": "2 — Fobos e Deimos" }
+      ],
+      "composition": "Rochoso, coberto por poeira de óxido de ferro — a 'ferrugem' que lhe dá a cor vermelha. Calotas polares de gelo de água e CO₂.",
+      "atmosphere": "Fina (menos de 1% da pressão terrestre), 95% CO₂. Insuficiente para reter calor ou bloquear radiação, mas capaz de gerar tempestades de poeira que envolvem o planeta inteiro.",
+      "habitability": "O candidato número 1 à exploração humana. Marte já teve rios, lagos e talvez oceanos — os robôs encontram sinais de água antiga por toda parte. Se houve vida microbiana no passado, seus vestígios podem estar preservados no subsolo.",
+      "astrobio": true,
+      "importantMoons": [
+        { "name": "Fobos", "blurb": "Minúscula (22 km) e condenada: orbita tão perto que a gravidade marciana a destruirá em ~50 milhões de anos, possivelmente formando um anel." },
+        { "name": "Deimos", "blurb": "Ainda menor (12 km) e mais distante. Fobos e Deimos podem ser asteroides capturados — ou destroços de um impacto antigo." }
+      ],
+      "curiosities": [
+        "Abriga o maior vulcão do Sistema Solar: Olympus Mons, com 21 km de altura — quase 3 Everests.",
+        "O cânion Valles Marineris se estenderia de São Paulo a Manaus.",
+        "O helicóptero Ingenuity realizou ali o primeiro voo controlado em outro planeta (2021)."
+      ],
+      "missions": ["Viking 1 e 2 — primeiros pousos (1976)", "Spirit e Opportunity", "Curiosity (2012–)", "Perseverance + Ingenuity (2021–)", "Mars Sample Return — em planejamento"]
+    },
+    {
+      "id": "belt",
+      "kind": "region",
+      "chapter": "Capítulo 4 · Zona de transição",
+      "name": "Cinturão de Asteroides",
+      "type": "Região de corpos rochosos",
+      "facts": [
+        { "label": "Localização", "value": "entre Marte e Júpiter (2,2 a 3,2 UA)" },
+        { "label": "Maior corpo", "value": "Ceres — 940 km, planeta anão" },
+        { "label": "Massa total", "value": "apenas ~4% da massa da Lua" },
+        { "label": "Objetos catalogados", "value": "mais de 1 milhão" }
+      ],
+      "composition": "Rocha, metal e, nos corpos mais distantes, gelo. São sobras da formação do Sistema Solar: material que a gravidade de Júpiter impediu de se aglutinar em um planeta.",
+      "habitability": "Sem interesse habitável, mas enorme interesse científico e econômico: asteroides preservam o material original da nebulosa solar e podem ser minerados no futuro.",
+      "curiosities": [
+        "Ao contrário dos filmes, o cinturão é quase vazio: a distância média entre asteroides é de ~1 milhão de km. Naves o atravessam sem desviar de nada.",
+        "Ceres tem água: criovulcões e depósitos de sais brilhantes na cratera Occator.",
+        "Muitos meteoritos que caem na Terra vêm daqui — são amostras grátis do sistema primitivo."
+      ],
+      "missions": ["Dawn — orbitou Vesta e Ceres", "Hayabusa 1 e 2 (JAXA) — amostras de asteroides", "OSIRIS-REx (NASA) — amostra de Bennu", "DART — desviou um asteroide de propósito (2022)"]
+    },
+    {
+      "id": "jupiter",
+      "kind": "planet",
+      "chapter": "Capítulo 5 · Gigantes externos",
+      "name": "Júpiter",
+      "type": "Gigante gasoso",
+      "facts": [
+        { "label": "Distância média do Sol", "value": "778,5 milhões km (5,2 UA)" },
+        { "label": "Diâmetro", "value": "139.820 km — 11 Terras lado a lado" },
+        { "label": "Duração do dia", "value": "9 h 56 min — o dia mais curto" },
+        { "label": "Duração do ano", "value": "11,9 anos terrestres" },
+        { "label": "Temperatura", "value": "≈ −110 °C no topo das nuvens" },
+        { "label": "Gravidade", "value": "2,53 × a da Terra" },
+        { "label": "Luas conhecidas", "value": "95 confirmadas" }
+      ],
+      "composition": "Hidrogênio e hélio, como uma estrela que não acendeu. Não tem superfície sólida: o gás vai ficando mais denso até virar hidrogênio metálico líquido. Tem mais massa que todos os outros planetas somados — 2,5 vezes.",
+      "atmosphere": "Faixas de nuvens em turbulência permanente. A Grande Mancha Vermelha é uma tempestade maior que a Terra, ativa há pelo menos 350 anos.",
+      "habitability": "O planeta em si é inabitável, mas suas luas geladas estão entre os melhores lugares para procurar vida — por isso duas missões estão a caminho delas agora.",
+      "importantMoons": [
+        { "name": "Io", "blurb": "O corpo mais vulcânico do Sistema Solar: a gravidade de Júpiter o 'amassa' e o mantém derretido por dentro. Centenas de vulcões ativos." },
+        { "name": "Europa", "blurb": "Sob a casca de gelo, um oceano de água líquida com mais água que todos os oceanos da Terra. Um dos alvos mais promissores na busca por vida.", "astrobio": true },
+        { "name": "Ganimedes", "blurb": "A maior lua do Sistema Solar (5.268 km) — maior que Mercúrio. Única lua com campo magnético próprio; também esconde um oceano interno." },
+        { "name": "Calisto", "blurb": "A superfície mais craterada do sistema, praticamente inalterada há 4 bilhões de anos — um fóssil geológico." }
+      ],
+      "curiosities": [
+        "Funciona como 'escudo gravitacional': captura ou desvia cometas e asteroides que poderiam atingir os planetas internos.",
+        "Em 1994, o cometa Shoemaker-Levy 9 se espatifou em Júpiter diante dos telescópios do mundo todo.",
+        "Tem anéis — finos e escuros, descobertos pela Voyager 1."
+      ],
+      "missions": ["Pioneer 10/11 e Voyager 1/2 — sobrevoos", "Galileo — orbitou nos anos 1990", "Juno (2016–) — estuda o interior", "Europa Clipper (NASA) e JUICE (ESA) — a caminho das luas geladas"]
+    },
+    {
+      "id": "saturn",
+      "kind": "planet",
+      "chapter": "Capítulo 5 · Gigantes externos",
+      "name": "Saturno",
+      "type": "Gigante gasoso",
+      "facts": [
+        { "label": "Distância média do Sol", "value": "1,43 bilhão km (9,5 UA)" },
+        { "label": "Diâmetro", "value": "116.460 km (sem contar os anéis)" },
+        { "label": "Duração do dia", "value": "10 h 42 min" },
+        { "label": "Duração do ano", "value": "29,4 anos terrestres" },
+        { "label": "Temperatura", "value": "≈ −140 °C" },
+        { "label": "Gravidade", "value": "1,06 × a da Terra" },
+        { "label": "Luas conhecidas", "value": "274 — o recorde do Sistema Solar" }
+      ],
+      "composition": "Hidrogênio e hélio. É o planeta menos denso: flutuaria em uma banheira suficientemente grande (densidade menor que a da água).",
+      "atmosphere": "Faixas suaves de nuvens de amônia. No polo norte, uma tempestade hexagonal perfeita, com lados maiores que a Terra — um dos padrões mais estranhos do sistema.",
+      "habitability": "Inabitável, mas duas de suas luas — Titã e Encélado — estão no topo da lista de mundos com potencial para abrigar vida.",
+      "importantMoons": [
+        { "name": "Titã", "blurb": "Maior lua de Saturno, com atmosfera mais densa que a da Terra. Tem chuva, rios e lagos — de metano líquido. Sob a superfície, provavelmente um oceano de água. O drone Dragonfly voará por lá na década de 2030.", "astrobio": true },
+        { "name": "Encélado", "blurb": "Pequena lua branca que ejeta gêiseres de água do oceano sob seu gelo. A Cassini voou através dos jatos e detectou moléculas orgânicas — ingredientes de vida saindo de graça pelo espaço.", "astrobio": true }
+      ],
+      "curiosities": [
+        "Os anéis têm 280.000 km de largura, mas em média só ~10 metros de espessura — proporcionalmente mais finos que uma folha de papel.",
+        "São feitos de bilhões de fragmentos de gelo quase puro, de grãos de poeira a blocos de casa.",
+        "Podem ser jovens (dezenas de milhões de anos) e estão lentamente 'chovendo' sobre o planeta."
+      ],
+      "missions": ["Pioneer 11 e Voyager 1/2 — sobrevoos", "Cassini-Huygens (2004–2017) — orbitou 13 anos e pousou a sonda Huygens em Titã", "Dragonfly — drone para Titã (lançamento previsto para 2028)"]
+    },
+    {
+      "id": "uranus",
+      "kind": "planet",
+      "chapter": "Capítulo 6 · Gigantes gelados",
+      "name": "Urano",
+      "type": "Gigante gelado",
+      "facts": [
+        { "label": "Distância média do Sol", "value": "2,87 bilhões km (19,2 UA)" },
+        { "label": "Diâmetro", "value": "50.724 km — 4 Terras lado a lado" },
+        { "label": "Duração do dia", "value": "17 h 14 min (rotação retrógrada)" },
+        { "label": "Duração do ano", "value": "84 anos terrestres" },
+        { "label": "Temperatura", "value": "≈ −195 °C (a atmosfera mais fria do sistema)" },
+        { "label": "Gravidade", "value": "0,89 × a da Terra" },
+        { "label": "Luas conhecidas", "value": "28" }
+      ],
+      "composition": "Um 'gigante gelado': manto de água, amônia e metano em estado superiônico ao redor de um núcleo rochoso — diferente dos gigantes gasosos, que são quase só hidrogênio e hélio.",
+      "atmosphere": "Hidrogênio, hélio e metano — é o metano que absorve a luz vermelha e lhe dá o tom ciano sereno e quase sem detalhes visíveis.",
+      "habitability": "Sem perspectiva de habitabilidade: frio extremo, pressões esmagadoras e nenhuma superfície.",
+      "curiosities": [
+        "Gira 'deitado': seu eixo é inclinado 98°, provavelmente por uma colisão colossal no passado. Cada polo passa 42 anos no sol e 42 anos no escuro.",
+        "Tem 13 anéis finos e escuros, descobertos antes dos de Júpiter.",
+        "Suas luas têm nomes de personagens de Shakespeare: Miranda, Ariel, Titânia, Oberon...",
+        "No interior de Urano e Netuno, pode literalmente 'chover diamante'."
+      ],
+      "missions": ["Voyager 2 — única visita, um sobrevoo em 1986. Uma missão orbital a Urano é a prioridade da próxima década da ciência planetária dos EUA."]
+    },
+    {
+      "id": "neptune",
+      "kind": "planet",
+      "chapter": "Capítulo 6 · Gigantes gelados",
+      "name": "Netuno",
+      "type": "Gigante gelado",
+      "facts": [
+        { "label": "Distância média do Sol", "value": "4,5 bilhões km (30,1 UA)" },
+        { "label": "Diâmetro", "value": "49.244 km" },
+        { "label": "Duração do dia", "value": "16 h 6 min" },
+        { "label": "Duração do ano", "value": "165 anos terrestres" },
+        { "label": "Temperatura", "value": "≈ −200 °C" },
+        { "label": "Gravidade", "value": "1,14 × a da Terra" },
+        { "label": "Luas conhecidas", "value": "16" }
+      ],
+      "composition": "Como Urano: núcleo rochoso envolto por um manto de 'gelos' de água, amônia e metano, sob atmosfera de hidrogênio e hélio.",
+      "atmosphere": "O azul profundo vem do metano. Abriga os ventos mais rápidos do Sistema Solar: até 2.100 km/h — supersônicos, sem nenhum continente para freá-los.",
+      "habitability": "Inabitável. Sua lua Tritão, porém, intriga os cientistas: pode ter um oceano sob o gelo.",
+      "importantMoons": [
+        { "name": "Tritão", "blurb": "Orbita ao contrário da rotação de Netuno — forte indício de que é um objeto do Cinturão de Kuiper capturado, um 'primo' de Plutão. Tem gêiseres de nitrogênio e talvez um oceano interno.", "astrobio": true }
+      ],
+      "curiosities": [
+        "Foi descoberto 'no papel' (1846): matemáticos previram sua posição pelas perturbações na órbita de Urano antes de qualquer telescópio o encontrar.",
+        "Desde a descoberta, completou apenas uma volta ao redor do Sol (em 2011).",
+        "A Voyager 2 fotografou a 'Grande Mancha Escura', uma tempestade do tamanho da Terra que depois desapareceu."
+      ],
+      "missions": ["Voyager 2 — única visita, em 1989. Nenhuma outra nave voltou lá desde então."]
+    },
+    {
+      "id": "pluto",
+      "kind": "dwarf",
+      "chapter": "Capítulo 7 · Fronteira distante",
+      "name": "Plutão",
+      "type": "Planeta anão",
+      "facts": [
+        { "label": "Distância média do Sol", "value": "5,9 bilhões km (39,5 UA)" },
+        { "label": "Órbita", "value": "excêntrica: varia de 29,7 a 49,3 UA e por 20 anos fica mais perto do Sol que Netuno" },
+        { "label": "Diâmetro", "value": "2.377 km — menor que a nossa Lua" },
+        { "label": "Duração do dia", "value": "6,4 dias terrestres" },
+        { "label": "Duração do ano", "value": "248 anos terrestres" },
+        { "label": "Temperatura", "value": "≈ −230 °C" },
+        { "label": "Gravidade", "value": "0,06 × a da Terra" },
+        { "label": "Luas conhecidas", "value": "5 — Caronte é a maior" }
+      ],
+      "composition": "Gelo de nitrogênio, metano e monóxido de carbono sobre um leito de gelo de água duro como rocha, com montanhas de até 3.500 m e a icônica geleira em forma de coração (Sputnik Planitia).",
+      "atmosphere": "Fina e sazonal, de nitrogênio: sublima quando Plutão se aproxima do Sol e recongela quando se afasta.",
+      "habitability": "Frio demais para vida como a conhecemos, mas pode esconder um oceano líquido sob o gelo — o que redefiniria onde 'oceanos' podem existir.",
+      "importantMoons": [
+        { "name": "Caronte", "blurb": "Com metade do diâmetro de Plutão, é tão grande que os dois orbitam um ponto no espaço entre eles — na prática, um sistema duplo. Um sempre mostra a mesma face para o outro." }
+      ],
+      "curiosities": [
+        "Descoberto em 1930 pelo americano Clyde Tombaugh, aos 24 anos, comparando fotos do céu.",
+        "Em 2006, a União Astronômica Internacional criou a categoria 'planeta anão': Plutão domina seu tamanho, mas não 'limpou' sua órbita — critério que o reclassificou.",
+        "É o maior objeto conhecido do Cinturão de Kuiper, o anel de mundos gelados além de Netuno onde nascem muitos cometas.",
+        "A New Horizons revelou em 2015 um mundo geologicamente vivo — não a bola de gelo morta que se esperava."
+      ],
+      "missions": ["New Horizons — sobrevoo histórico em 14 de julho de 2015, após 9 anos e meio de viagem; seguiu depois para o objeto Arrokoth, no fundo do Cinturão de Kuiper"]
+    },
+    {
+      "id": "finale",
+      "kind": "finale",
+      "chapter": "Capítulo 8 · Encerramento",
+      "name": "O Pálido Ponto Azul",
+      "subtitle": "O fim da visita — e o começo da exploração",
+      "paragraphs": [
+        "Você percorreu 5,9 bilhões de quilômetros: uma estrela, oito planetas, dezenas de luas, um cinturão de rochas e a fronteira gelada do Cinturão de Kuiper. E isso é só o quintal — a nuvem de Oort, o limite gravitacional do Sol, fica mil vezes mais longe que Plutão.",
+        "Em toda essa imensidão, até agora, só encontramos vida em um lugar. Mas os oceanos escondidos de Europa e Encélado, os lagos de metano de Titã e os rios secos de Marte nos lembram: os ingredientes estão espalhados por toda parte. A pergunta 'estamos sós?' tem, pela primeira vez na história, missões concretas tentando respondê-la.",
+        "A ciência é isso: transformar pontos de luz no céu em mundos com montanhas, tempestades e mistérios. Cada sonda, cada telescópio, cada pergunta bem feita amplia o mapa. Obrigado pela visita — o universo segue em cartaz."
+      ],
+      "scaleNote": "“Astronomia é uma experiência de humildade e construção de caráter.” — Carl Sagan, sobre a foto do Pálido Ponto Azul."
+    }
+  ]
+}

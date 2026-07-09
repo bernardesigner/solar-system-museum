@@ -1,0 +1,96 @@
+/* ============================================================
+   tokens.css — fonte única de verdade da identidade visual
+   Museu do Sistema Solar
+   Todo valor de cor, tipo, espaço, raio, sombra e duração
+   usado em styles.css nasce aqui. (Lei anti-floop nº 1)
+   ============================================================ */
+
+:root {
+  /* ---- Cor: espaço profundo ---- */
+  --color-bg: #05070f;                      /* fundo do universo */
+  --color-bg-loading: #070a14;              /* tela de carregamento */
+  --color-text: #e9edf5;                    /* texto principal (contraste AA sobre vidro) */
+  --color-text-muted: #a7b0c3;              /* legendas, rótulos */
+  --color-heading: #ffffff;
+
+  --color-accent: #8ec9ff;                  /* azul-gelo: links, foco, destaques */
+  --color-accent-warm: #ffb35c;             /* âmbar solar: chips de estrela, realces */
+  --color-astrobio: #7ee0b8;                /* verde-vida: interesse astrobiológico */
+
+  /* ---- Vidro fosco (placas de museu) ---- */
+  --glass-bg: rgba(13, 18, 34, 0.55);
+  --glass-bg-strong: rgba(13, 18, 34, 0.78); /* fallback sem backdrop-filter / leitura densa */
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-highlight: rgba(255, 255, 255, 0.06);
+  --glass-blur: 18px;
+  --glass-saturate: 140%;
+
+  /* ---- Tipografia ---- */
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+
+  --text-hero: clamp(2.2rem, 6vw, 4rem);
+  --text-title: clamp(1.5rem, 3.5vw, 2.25rem);
+  --text-subtitle: clamp(1.05rem, 2.2vw, 1.35rem);
+  --text-body: clamp(0.95rem, 1.6vw, 1.05rem);
+  --text-small: 0.85rem;
+  --text-label: 0.72rem;                    /* rótulos uppercase dos fatos */
+
+  --leading-body: 1.65;
+  --leading-tight: 1.15;
+  --tracking-label: 0.12em;
+
+  /* ---- Espaço ---- */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.25rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-panel: clamp(1.25rem, 3vw, 2rem);  /* respiro interno das placas */
+  --space-edge: clamp(1rem, 4vw, 3rem);      /* margem das bordas da tela */
+
+  /* ---- Forma ---- */
+  --radius-panel: 20px;
+  --radius-chip: 999px;
+  --radius-control: 12px;
+  --border-hair: 1px;
+
+  /* ---- Sombra / brilho ---- */
+  --shadow-panel: 0 20px 60px rgba(0, 0, 0, 0.45);
+  --glow-focus: 0 0 0 3px rgba(142, 201, 255, 0.55);
+
+  /* ---- Movimento ---- */
+  --dur-fast: 0.2s;
+  --dur-med: 0.5s;
+  --dur-slow: 0.9s;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Órbitas do preloader: mais interno gira mais rápido (como no sistema real) */
+  --dur-orbit-1: 3.5s;
+  --dur-orbit-2: 5.5s;
+  --dur-orbit-3: 8s;
+  --dur-orbit-4: 12s;
+  --dur-sun-pulse: 3.2s;
+
+  /* ---- Camadas ---- */
+  --z-canvas: 0;
+  --z-panels: 10;
+  --z-nav: 20;
+  --z-loading: 100;
+
+  /* ---- Métricas de UI ---- */
+  --panel-width: min(92vw, 30rem);
+  --touch-target: 44px;                     /* mínimo de acessibilidade em toque */
+  --stop-height: 170vh;                     /* altura de scroll de cada parada */
+  --stop-height-long: 240vh;                /* intro e encerramento */
+
+  /* ---- Preloader: mini sistema solar da tela de carregamento ---- */
+  --preload-sun-size: 30px;
+  --preload-sun-edge: #d98a2b;              /* borda quente do disco solar */
+  --preload-sun-glow: rgba(255, 179, 92, 0.5);
+  --preload-orbit-1: 84px;                  /* diâmetros das 4 órbitas */
+  --preload-orbit-2: 138px;
+  --preload-orbit-3: 194px;
+  --preload-orbit-4: 250px;
+  --preload-planet-size: 9px;
+}

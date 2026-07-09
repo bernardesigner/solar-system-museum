@@ -1,0 +1,515 @@
+/* ============================================================
+   styles.css — Museu do Sistema Solar
+   Usa exclusivamente os tokens semânticos de tokens.css.
+   Mobile-first: base é o menor viewport; min-width amplia.
+   ============================================================ */
+
+/* ---------- Reset mínimo ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  /* O Lenis assume o smooth scroll; nativo ficaria em conflito */
+  scroll-behavior: auto;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- Acessibilidade ---------- */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--glow-focus);
+  border-radius: var(--radius-control);
+}
+
+.skip-link {
+  position: fixed;
+  top: var(--space-xs);
+  left: var(--space-xs);
+  z-index: var(--z-loading);
+  padding: var(--space-sm) var(--space-md);
+  background: var(--glass-bg-strong);
+  color: var(--color-text);
+  border-radius: var(--radius-control);
+  transform: translateY(-200%);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+/* ---------- Cena 3D (fundo fixo) ---------- */
+.scene-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-canvas);
+  width: 100%;
+  height: 100dvh;
+  display: block;
+}
+
+/* ---------- Tela de carregamento ---------- */
+.loading {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-loading);
+  display: grid;
+  place-content: center;
+  gap: var(--space-md);
+  text-align: center;
+  background: var(--color-bg-loading);
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+
+.loading[hidden] {
+  display: none;
+}
+
+.loading.is-done {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loading-title {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  color: var(--color-heading);
+  letter-spacing: 0.04em;
+}
+
+.loading-bar {
+  width: min(60vw, 18rem);
+  height: 2px;
+  margin-inline: auto;
+  background: var(--glass-border);
+  border-radius: var(--radius-chip);
+  overflow: hidden;
+}
+
+.loading-bar-fill {
+  width: 0%;
+  height: 100%;
+  background: var(--color-accent);
+  transition: width var(--dur-fast) linear;
+}
+
+.loading-hint {
+  color: var(--color-text-muted);
+  font-size: var(--text-small);
+}
+
+/* ---------- Preloader: mini sistema solar ---------- */
+.preloader-system {
+  position: relative;
+  width: var(--preload-orbit-4);
+  height: var(--preload-orbit-4);
+  margin-inline: auto;
+}
+
+/* Sol central: núcleo branco esmaecendo para âmbar, com brilho pulsante */
+.preloader-sun {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--preload-sun-size);
+  height: var(--preload-sun-size);
+  margin: calc(var(--preload-sun-size) / -2) 0 0 calc(var(--preload-sun-size) / -2);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 42%,
+    var(--color-heading),
+    var(--color-accent-warm) 55%,
+    var(--preload-sun-edge)
+  );
+  box-shadow: 0 0 22px 4px var(--preload-sun-glow);
+  animation: preload-pulse var(--dur-sun-pulse) ease-in-out infinite;
+}
+
+/* Cada órbita é um anel fino que gira, carregando seu planeta ao redor */
+.preloader-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: var(--border-hair) solid var(--glass-border);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation-name: preload-spin;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.preloader-orbit--1 {
+  width: var(--preload-orbit-1);
+  height: var(--preload-orbit-1);
+  animation-duration: var(--dur-orbit-1);
+}
+
+.preloader-orbit--2 {
+  width: var(--preload-orbit-2);
+  height: var(--preload-orbit-2);
+  animation-duration: var(--dur-orbit-2);
+}
+
+.preloader-orbit--3 {
+  width: var(--preload-orbit-3);
+  height: var(--preload-orbit-3);
+  animation-duration: var(--dur-orbit-3);
+}
+
+.preloader-orbit--4 {
+  width: var(--preload-orbit-4);
+  height: var(--preload-orbit-4);
+  animation-duration: var(--dur-orbit-4);
+}
+
+/* Planeta ancorado no topo do anel (12h); a rotação do anel o faz orbitar */
+.preloader-planet {
+  position: absolute;
+  top: calc(var(--preload-planet-size) / -2);
+  left: 50%;
+  width: var(--preload-planet-size);
+  height: var(--preload-planet-size);
+  margin-left: calc(var(--preload-planet-size) / -2);
+  border-radius: 50%;
+  background: var(--color-text-muted);
+}
+
+/* Tons distintos por órbita, evocando planetas diferentes */
+.preloader-orbit--2 .preloader-planet {
+  background: var(--color-accent-warm);
+}
+
+.preloader-orbit--3 .preloader-planet {
+  background: var(--color-accent);
+}
+
+.preloader-orbit--4 .preloader-planet {
+  background: var(--color-astrobio);
+}
+
+@keyframes preload-spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+@keyframes preload-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.88;
+  }
+}
+
+/* Menos movimento: congela as órbitas nas posições iniciais */
+@media (prefers-reduced-motion: reduce) {
+  .preloader-orbit,
+  .preloader-sun {
+    animation: none;
+  }
+}
+
+/* ---------- Percurso de scroll ---------- */
+.exhibit {
+  position: relative;
+  z-index: var(--z-panels);
+}
+
+.stop {
+  min-height: var(--stop-height);
+  display: flex;
+  align-items: flex-start;
+  padding: var(--space-edge);
+}
+
+.stop[data-kind="intro"],
+.stop[data-kind="finale"] {
+  min-height: var(--stop-height-long);
+  justify-content: center;
+  text-align: center;
+}
+
+/* ---------- Placa de museu (frosted glass) ---------- */
+.panel {
+  /* A placa entra depois do corpo celeste dominar a tela (margin-top),
+     gruda enquanto a câmera "estaciona" na parada (sticky) e libera o
+     scroll interno quando o conteúdo é maior que a janela */
+  position: sticky;
+  top: 12vh;
+  margin-top: 50vh;
+  /* 88vh = espaço abaixo do topo sticky; o desconto reserva a faixa da
+     barra de navegação fixa para a placa nunca ficar por baixo dela */
+  max-height: calc(88vh - var(--touch-target) - var(--space-md));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  width: var(--panel-width);
+  padding: var(--space-panel);
+  background: var(--glass-bg);
+  border: var(--border-hair) solid var(--glass-border);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-panel), inset 0 1px 0 var(--glass-highlight);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+}
+
+/* A placa de entrada recebe o visitante já visível, sem exigir scroll */
+.stop[data-kind="intro"] .panel {
+  margin-top: 8vh;
+}
+
+/* Navegadores sem backdrop-filter: vidro mais opaco preserva a leitura */
+@supports not (backdrop-filter: blur(1px)) {
+  .panel {
+    background: var(--glass-bg-strong);
+  }
+}
+
+.panel-chapter {
+  font-size: var(--text-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-xs);
+}
+
+.panel-title {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  line-height: var(--leading-tight);
+  color: var(--color-heading);
+}
+
+.stop[data-kind="intro"] .panel-title,
+.stop[data-kind="finale"] .panel-title {
+  font-size: var(--text-hero);
+}
+
+.panel-subtitle {
+  font-size: var(--text-subtitle);
+  color: var(--color-text-muted);
+  margin-top: var(--space-2xs);
+}
+
+.panel-type {
+  display: inline-block;
+  margin-top: var(--space-sm);
+  padding: var(--space-2xs) var(--space-sm);
+  border: var(--border-hair) solid var(--glass-border);
+  border-radius: var(--radius-chip);
+  font-size: var(--text-small);
+  color: var(--color-accent-warm);
+}
+
+.panel p {
+  margin-top: var(--space-md);
+}
+
+.panel-note {
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: var(--border-hair) solid var(--glass-border);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+/* Grade de fatos (distância, diâmetro, dia...) */
+.facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-sm) var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.fact dt {
+  font-size: var(--text-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.fact dd {
+  color: var(--color-text);
+}
+
+/* Blocos rotulados (composição, atmosfera, habitabilidade) */
+.panel-section {
+  margin-top: var(--space-md);
+}
+
+.panel-section > h3 {
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-2xs);
+}
+
+.panel-section > p,
+.panel-section li {
+  color: var(--color-text);
+}
+
+.panel-section ul {
+  padding-left: 1.1em;
+  display: grid;
+  gap: var(--space-xs);
+  margin-top: var(--space-2xs);
+}
+
+/* Luas importantes */
+.moon-item strong {
+  color: var(--color-heading);
+}
+
+.badge-astrobio {
+  display: inline-block;
+  margin-left: var(--space-2xs);
+  padding: 0 var(--space-xs);
+  border-radius: var(--radius-chip);
+  border: var(--border-hair) solid var(--color-astrobio);
+  color: var(--color-astrobio);
+  font-size: var(--text-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+/* ---------- Navegação da exposição ---------- */
+.nav {
+  position: fixed;
+  z-index: var(--z-nav);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-edge);
+}
+
+.nav-btn {
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
+  display: grid;
+  place-content: center;
+  padding: 0 var(--space-sm);
+  background: var(--glass-bg);
+  border: var(--border-hair) solid var(--glass-border);
+  border-radius: var(--radius-control);
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  cursor: pointer;
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  transition: border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out);
+}
+
+.nav-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.nav-status {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  padding: var(--space-xs) var(--space-md);
+  background: var(--glass-bg);
+  border: var(--border-hair) solid var(--glass-border);
+  border-radius: var(--radius-control);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+}
+
+.nav-stop-name {
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  color: var(--color-heading);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nav-progress {
+  height: 2px;
+  margin-top: var(--space-2xs);
+  background: var(--glass-border);
+  border-radius: var(--radius-chip);
+  overflow: hidden;
+}
+
+.nav-progress-fill {
+  width: 0%;
+  height: 100%;
+  background: var(--color-accent);
+}
+
+/* ---------- Rodapé de créditos ---------- */
+.credits {
+  position: relative;
+  z-index: var(--z-panels);
+  padding: var(--space-lg) var(--space-edge) calc(var(--space-xl) + var(--touch-target));
+  text-align: center;
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.credits a {
+  color: var(--color-accent);
+}
+
+/* ---------- Desktop: placa ancora na lateral ---------- */
+@media (min-width: 48rem) {
+  /* Alterna a placa entre esquerda e direita para variar a composição
+     e deixar o corpo celeste sempre visível do outro lado */
+  .stop:nth-child(even):not([data-kind="intro"]):not([data-kind="finale"]) {
+    justify-content: flex-end;
+  }
+
+  .facts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ---------- Menos movimento ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

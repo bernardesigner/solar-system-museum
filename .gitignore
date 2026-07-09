@@ -1,0 +1,13 @@
+# SO / editores
+.DS_Store
+Thumbs.db
+*.log
+
+# Node (só se usar tooling local; o site em si não precisa)
+node_modules/
+
+# Vercel CLI (link local do projeto — não versionar)
+.vercel/
+
+# Claude Code (config local da máquina)
+.claude/settings.local.json
